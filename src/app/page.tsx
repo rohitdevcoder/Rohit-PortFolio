@@ -60,8 +60,8 @@ const projectsData = [
     title: "FinCalcuMate",
     icon: Calculator,
     description:
-    "A scalable full-stack platform housing 70+ dynamic utility calculators. Engineered for high performance and optimal user experience by implementing Cloudflare Pages, Edge Runtime, technical SEO strategies, Google Analytics integration, and customizable downloadable reporting features.",
-    tech: ["Next Js","TypeScript" ,"Tailwind", "MongoDB","Express js", "Node.js","Multer","Cloudinary", "Node mailer", "Cloudflare", "Hostinger"],
+    "Built a scalable full-stack platform with 70+ dynamic calculators, optimized for performance and UX using Cloudflare Pages, Edge Runtime, SEO strategies, analytics integration, and downloadable reports.",
+    tech: ["Next Js","TypeScript" ,"Tailwind", "MongoDB","Express js", "Node.js","Cloudinary", "Node mailer", "Cloudflare", "Hostinger"],
     date: "March 2026",
     // github: "https://github.com/rohitdevcoder",
     demo: "https://fincalcumate.com", // Add your live link here
@@ -73,7 +73,7 @@ const projectsData = [
     icon: Building2 ,
     description:
     "A responsive and scalable full-stack B2B platform with a custom admin panel for lead management, featuring conversion-focused UI elements like time-slot scheduling, automated emails, and WhatsApp integration.",
-    tech: ["Next Js","TypeScript" ,"Tailwind", "MongoDB","Express js","Multer","Cloudinary", "Node.js","Node mailer", "Cloudflare"],
+    tech: ["Next Js","TypeScript" ,"Tailwind", "MongoDB","Express js","Cloudinary", "Node.js","Node mailer", "Cloudflare"],
     date: "Feb 2026",
     // github: "https://github.com/rohitdevcoder",
     demo: "https://asquare-frontend.pages.dev", // Add your live link here
@@ -268,7 +268,7 @@ const App: React.FC = () => {
 
         {/* --- SECTION TITLE: PROJECTS --- */}
         <div
-          className={`col-span-1 ${theme.panel} p-10 md:p-16 flex flex-col justify-center min-h-75 transition-colors duration-300`}
+          className={`col-span-1 ${theme.panel} p-10 md:p-16 flex flex-col justify-center min-h-80 transition-colors duration-300`}
         >
           <p
             className={`text-xs font-semibold ${theme.textFaint} uppercase tracking-widest mb-4`}
@@ -291,7 +291,7 @@ const App: React.FC = () => {
             onClick={() =>
               setActiveProject(activeProject === project.id ? null : project.id)
             }
-            className={`group relative col-span-1 ${theme.panel} min-h-75 flex items-center justify-center p-8 overflow-hidden cursor-pointer transition-colors duration-300`}
+            className={`group relative col-span-1 ${theme.panel} min-h-80 flex items-center justify-center p-8 overflow-hidden cursor-pointer transition-colors duration-300`}
           >
             {/* Logo View */}
             <div
