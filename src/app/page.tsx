@@ -60,8 +60,8 @@ const projectsData = [
     title: "FinCalcuMate",
     icon: Calculator,
     description:
-      "A full-stack MERN e-commerce platform marketing industrial products to an international audience with automated Node mailer communications.",
-    tech: ["Next Js","TypeScript" ,"Tailwind", "MongoDB","Express js", "Node.js","Node mailer", "Cloudflare", "Hostinger"],
+    "A scalable full-stack platform housing 70+ dynamic utility calculators. Engineered for high performance and optimal user experience by implementing Cloudflare Pages, Edge Runtime, technical SEO strategies, Google Analytics integration, and customizable downloadable reporting features.",
+    tech: ["Next Js","TypeScript" ,"Tailwind", "MongoDB","Express js", "Node.js","Multer","Cloudinary", "Node mailer", "Cloudflare", "Hostinger"],
     date: "March 2026",
     // github: "https://github.com/rohitdevcoder",
     demo: "https://fincalcumate.com", // Add your live link here
@@ -72,8 +72,8 @@ const projectsData = [
     title: "Asquare Innovations",
     icon: Building2 ,
     description:
-      "A full-stack MERN e-commerce platform marketing industrial products to an international audience with automated Node mailer communications.",
-    tech: ["Next Js","TypeScript" ,"Tailwind", "MongoDB","Express js", "Node.js","Node mailer", "Cloudflare"],
+    "A responsive, full-stack B2B corporate platform optimized for ultra-fast, scalable performance. Built a custom backend admin panel for seamless lead and data management, and accelerated client onboarding by implementing conversion-focused UI features, including dynamic time-slot scheduling, automated email routing, and direct WhatsApp integration.",
+    tech: ["Next Js","TypeScript" ,"Tailwind", "MongoDB","Express js","Multer","Cloudinary", "Node.js","Node mailer", "Cloudflare"],
     date: "Feb 2026",
     // github: "https://github.com/rohitdevcoder",
     demo: "https://asquare-frontend.pages.dev", // Add your live link here
@@ -84,8 +84,8 @@ const projectsData = [
     title: "Royel Fab",
     icon: ShoppingBag,
     description:
-      "A full-stack MERN e-commerce platform marketing industrial products to an international audience with automated Node mailer communications.",
-    tech: ["React", "Tailwind","Express js", "MongoDB", "Node.js"],
+      "A MERN-based e-commerce platform with a responsive React frontend and Node.js backend, including automated email features using Nodemailer.",
+    tech: ["React", "Tailwind","Express js","Multer","Cloudinary", "MongoDB","Node mailer", "Node.js"],
     date: "June 2025",
     github: "https://github.com/rohitdevcoder/RoyelFab",
     demo: "https://royel-fab.onrender.com", // Add your live link here
@@ -97,7 +97,7 @@ const projectsData = [
     title: "ID Fresh Food",
     icon: UtensilsCrossed,
     description:
-      "Website redesign featuring sophisticated micro-interactions and scroll animations to enhance user engagement on a mobile-first architecture.",
+      "A mobile-first website redesign that was officially selected for the Reimagine Round 2 project. Engineered a highly engaging, premium user experience by integrating GSAP to drive sophisticated scroll animations, dynamic visual storytelling, and seamless micro-interactions.",
     tech: ["HTML/CSS", "JS", "GSAP", "Anime.js"],
     date: "Jul 2024",
     github: "https://github.com/rohitdevcoder/idfresh-food",
@@ -109,11 +109,11 @@ const projectsData = [
     title: "Bidding Wale",
     icon: Gavel,
     description:
-      "Website redesign featuring sophisticated micro-interactions and scroll animations to enhance user engagement on a mobile-first architecture.",
+      "Designed a complete end-to-end UI for a tender listing platform as a freelance project using Figma, delivering responsive, high-fidelity mockups for both desktop and mobile with a strong focus on intuitive user experience.",
     tech: ["UI/UX", "Figma"],
-    date: "Aug 2025",
+    date: "March 2025",
     // github: "https://github.com/rohitdevcoder",
-    demo: "https://drive.google.com/file/d/17j9VgdSjDH2NdJr2DuxMp6hIlwErWxeo/view", // Add your live link here
+    demo: "https://www.figma.com/design/R5XaYzJSAycfOMUlEtb2z2/Bidding-wale-all-design-Experience?node-id=1-3&p=f", // Add your live link here
   }
 ];
 
@@ -256,7 +256,7 @@ const App: React.FC = () => {
           </div>
           <div className={`mt-12 pt-8 border-t ${theme.divider}`}>
             <a
-              href="https://linktr.ee/RohitMondal"
+              href="https://drive.google.com/file/d/1uswK8WMey3J9nqTTKIWITsbAM4_oO-a7/view"
               target="_blank"
               rel="noreferrer"
               className={`inline-flex items-center gap-2 text-sm font-bold hover:gap-3 transition-all ${theme.textStandard}`}
