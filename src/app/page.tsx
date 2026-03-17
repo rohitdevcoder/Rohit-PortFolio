@@ -72,7 +72,7 @@ const projectsData = [
     title: "Asquare Innovations",
     icon: Building2 ,
     description:
-    "A responsive, full-stack B2B corporate platform optimized for ultra-fast, scalable performance. Built a custom backend admin panel for seamless lead and data management, and accelerated client onboarding by implementing conversion-focused UI features, including dynamic time-slot scheduling, automated email routing, and direct WhatsApp integration.",
+    "A responsive and scalable full-stack B2B platform with a custom admin panel for lead management, featuring conversion-focused UI elements like time-slot scheduling, automated emails, and WhatsApp integration.",
     tech: ["Next Js","TypeScript" ,"Tailwind", "MongoDB","Express js","Multer","Cloudinary", "Node.js","Node mailer", "Cloudflare"],
     date: "Feb 2026",
     // github: "https://github.com/rohitdevcoder",
